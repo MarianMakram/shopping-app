@@ -24,6 +24,9 @@ class ProfileScreen extends StatelessWidget {
               ),
             ),
           ),
+          ClipOval(child: Image.asset('assets/image/akl1.jpg', width: 199,
+            height: 199,
+            fit: BoxFit.cover,),)
         ],
       ),
     );
