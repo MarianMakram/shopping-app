@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
-import 'package:flutter_application_1/screens/fav_screen.dart';
-import 'package:flutter_application_1/screens/home_screen.dart';
-import 'package:flutter_application_1/screens/profile_screen.dart';
+import 'package:flutter_application_1/UI/screens/fav_screen.dart';
+import 'package:flutter_application_1/UI/screens/home_screen.dart';
+import 'package:flutter_application_1/UI/screens/profile_screen.dart';
 
 class Test extends StatefulWidget {
   const Test({super.key});

@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:flutter_application_1/FeaturedProductsPage.dart';
+import 'package:flutter_application_1/UI/Product/FeaturedProductsPage.dart';
 import 'package:flutter_application_1/main.dart';
 
 class CategaryWidget extends StatelessWidget {

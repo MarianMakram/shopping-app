@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:flutter_application_1/ProductDetailPage.dart';
+import 'package:flutter_application_1/UI/Product/ProductDetailPage.dart';
 import 'package:flutter_application_1/main.dart';
 
 class ProductIteWidget extends StatefulWidget {

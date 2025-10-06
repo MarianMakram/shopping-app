@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:flutter_application_1/Product_item.dart';
+import 'package:flutter_application_1/UI/Product/Product_item.dart';
 
 class FeaturedProductsPage extends StatelessWidget {
   @override

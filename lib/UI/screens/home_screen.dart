@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
-import 'package:flutter_application_1/CategariesPage.dart';
-import 'package:flutter_application_1/Categary.dart';
-import 'package:flutter_application_1/FeaturedProductsPage.dart';
-import 'package:flutter_application_1/Product_item.dart';
+import 'package:flutter_application_1/UI/Categary/CategariesPage.dart';
+import 'package:flutter_application_1/UI/Categary/Categary.dart';
+import 'package:flutter_application_1/UI/Product/FeaturedProductsPage.dart';
+import 'package:flutter_application_1/UI/Product/Product_item.dart';
 
 class HomeWidget extends StatelessWidget {
   const HomeWidget({super.key});

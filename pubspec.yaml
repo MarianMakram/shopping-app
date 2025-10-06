@@ -30,10 +30,11 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
-
+  provider: ^6.0.5
   # The following adds the Cupertino Icons font to your application.
   # Use with the CupertinoIcons class for iOS style icons.
   cupertino_icons: ^1.0.8
+  flutter_animated_splash: ^0.0.10
 
 dev_dependencies:
   flutter_test:
@@ -59,33 +60,7 @@ flutter:
 
   # To add assets to your application, add an assets section, like this:
   assets:
-    - assets/image/sora1.jpg
-    - assets/image/sora2.jpg
-    - assets/image/sora3.jpg
-    - assets/image/sora4.jpg
-    - assets/image/sora5.jpg
-    - assets/image/sora6.jpg
-    - assets/image/sora8.jpg
-    - assets/image/sora9.jpg
-    - assets/image/sora12.jpg
-    - assets/image/sora13.jpg
-    - assets/image/akl1.jpg
-    - assets/image/akl2.jpg
-    - assets/image/akl3.jpg
-    - assets/image/akl4.jpg
-    - assets/image/akl5.jpg
-    - assets/image/akl6.jpg
-    - assets/image/akl7.jpg
-    - assets/image/akl.jpg
-    - assets/image/akl8.png
-    - assets/image/Categary1.png
-    - assets/image/Categary2.png
-    - assets/image/Categary3.png
-    - assets/image/Categary4.png
-    - assets/image/www.png
-    - assets/image/Group.png
-    - assets/image/Group 5.png
-    - assets/image/Remember me.png
+    - assets/image/
 
 
   
